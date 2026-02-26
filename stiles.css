@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FAF9F6;
+    color: #0E3B5C;
+}
+
+header {
+    background-color: #0E3B5C;
+    padding: 20px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #F4EBD0;
+}
+
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(14,59,92,0.6), rgba(14,59,92,0.6)),
+                url("img/playa.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+.hero img {
+    height: 300px;
+    width: auto;
+    padding: 0px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 23px;
+    background-color: #0E3B5C;
+    color: whitesmoke;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: gray;
+    color: #0E3B5C;
+    transform: scale(1.05);
+}
+
+.presentacion {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #F4EBD0;
+}
+
+.presentacion h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.presentacion p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    nav a {
+        font-size: 1rem;
+        padding: 8px 0;
+    }
+
+    .hero {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 120px;
+        margin-bottom: 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+        text-align: center;
+        font-size: 1rem;
+        padding: 12px;
+    }
+
+    .presentacion {
+        padding: 40px 20px;
+    }
+
+    .presentacion h2 {
+        font-size: 1.5rem;
+    }
+
+    .presentacion p {
+        font-size: 1rem;
+    }
+
+    footer {
+        padding: 15px;
+        font-size: 0.9rem;
+        text-align: center;
+    }
+}
+
+footer {
+    background-color: #0E3B5C;
+    color: whitesmoke;
+    text-align: center;
+    padding: 20px;
+}
